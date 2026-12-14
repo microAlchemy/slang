@@ -6,6 +6,7 @@
 // SPDX-License-Identifier: MIT
 //------------------------------------------------------------------------------
 #include "slang/util/Util.h"
+#include <cstdlib>
 
 #include <fmt/format.h>
 
